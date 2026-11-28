@@ -173,10 +173,10 @@ html { scroll-behavior: smooth; }
 .pf-av-i svg { display: block; }
 .pf-rc blockquote { white-space: pre-line; }
 
-.pf-cl { border-top: 1px solid #2a2a2a; margin-top: 36px; padding: 28px 0 32px; }
-.pf-cl .pf-tag { margin-bottom: 12px; }
-.pf-cl-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
-.pf-cl-list li { border-top: 1px solid #f0be28; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.pf-cl-list b { font-family: "Cairo", system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.5; color: #f2f2f2; text-align: left; }
-.pf-cl-list span { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #bdbdbd; }
-@media (min-width: 720px) { .pf-cl-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pf-clients { border-top: 1px solid #2a2a2a; margin-top: 36px; padding: 28px 0 32px; }
+.pf-clients .pf-tag { margin-bottom: 12px; }
+.pf-clients-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+.pf-clients-list li { border-top: 1px solid #f0be28; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.pf-clients-list b { font-family: "Cairo", system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.5; color: #f2f2f2; text-align: left; }
+.pf-clients-list span { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #bdbdbd; }
+@media (min-width: 720px) { .pf-clients-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
