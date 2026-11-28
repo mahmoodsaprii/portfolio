@@ -183,3 +183,5 @@ html { scroll-behavior: smooth; }
 .pf-rvbar { margin: 12px 0 22px; }
 .pf-rvbtn { font-size: 18px; font-weight: 600; min-height: 54px; padding: 0 36px; letter-spacing: .02em; }
 #reviews.pf-sec { margin-top: 0; padding-top: 0; border-top: 0; margin-bottom: 22px; }
+.pf-rvbtn { border: 2px solid #f0be28; color: #f0be28; background: transparent; }
+.pf-rvbtn[aria-pressed="true"] { background: #f0be28; color: #0d0d0d; border-color: #f0be28; }
