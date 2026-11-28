@@ -141,3 +141,6 @@ html { scroll-behavior: smooth; }
 .pf-si { display: inline-block; width: 22px; height: 22px; margin-right: 7px; vertical-align: -5px; color: #f0be28; line-height: 0; }
 .pf-si svg { display: block; width: 22px; height: 22px; }
 .pf-chip[aria-pressed="true"] .pf-si { color: #0d0d0d; }
+.pf-ct:not(.pf-ct-p) { position: relative; cursor: pointer; }
+.pf-ct:not(.pf-ct-p) .pf-cb > a::after { content: ""; position: absolute; inset: 0; border-radius: 16px; }
+.pf-ct:not(.pf-ct-p) .pf-cb > a:focus-visible::after { outline: 2px solid #f0be28; outline-offset: -2px; }
