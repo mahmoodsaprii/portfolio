@@ -180,4 +180,6 @@ html { scroll-behavior: smooth; }
 .pf-clients-list b { font-family: "Cairo", system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.5; color: #f2f2f2; text-align: left; }
 .pf-clients-list span { font-size: 11px; letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: #bdbdbd; overflow-wrap: anywhere; }
 @media (min-width: 720px) { .pf-clients-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.pf-rf { margin: 14px 0 16px; }
+.pf-rvbar { margin: 0 0 18px; padding-bottom: 18px; border-bottom: 1px solid #2a2a2a; }
+.pf-rvbtn { padding: 0 22px; }
+#reviews.pf-sec { margin-top: 0; padding-top: 0; border-top: 0; margin-bottom: 22px; }
