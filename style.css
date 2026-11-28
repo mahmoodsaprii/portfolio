@@ -138,3 +138,6 @@ html { scroll-behavior: smooth; }
 .pf-chip[aria-pressed="true"] .pf-d-dark { box-shadow: 0 0 0 1.5px #0d0d0d, inset -.8px -.8px 1.4px rgba(0,0,0,.5); }
 .pf-d-light { background: var(--hl), radial-gradient(circle at 35% 30%, #ffffff 0, #ececec 55%, #b2b2b2 100%); }
 .pf-d-multi { background: var(--hl), linear-gradient(135deg, #2f86c6 0 50%, #ffc830 50% 100%); }
+.pf-si { display: inline-block; width: 14px; height: 14px; margin-right: 7px; vertical-align: -2px; color: #f0be28; line-height: 0; }
+.pf-si svg { display: block; width: 14px; height: 14px; }
+.pf-chip[aria-pressed="true"] .pf-si { color: #0d0d0d; }
