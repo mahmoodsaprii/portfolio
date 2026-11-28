@@ -82,3 +82,10 @@ html { scroll-behavior: smooth; }
 .pf-subl { display: block; font-size: 11px; font-weight: 400; opacity: .72; letter-spacing: .02em; margin-top: 2px; }
 
 .pf-unit { font-size: 15px; font-weight: 500; color: #b5902a; margin-inline-start: 8px; letter-spacing: .01em; }
+
+.pf-acc { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; margin: 10px 0 0; padding: 0 16px; font: inherit; font-size: 15px; color: #f2f2f2; background: #171717; border: 1px solid #333; border-radius: 14px; cursor: pointer; text-align: start; }
+.pf-acc[aria-expanded="true"] { border-color: #f0be28; }
+.pf-acc-t { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #9a9a9a; }
+.pf-acc-v { flex: 1; font-weight: 600; color: #f0be28; }
+.pf-acc-c { font-size: 22px; line-height: 1; color: #f0be28; width: 24px; text-align: center; }
+.pf-chips[hidden] { display: none; }
