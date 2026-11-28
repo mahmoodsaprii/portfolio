@@ -159,3 +159,15 @@ html { scroll-behavior: smooth; }
 .pf-cta-t { font-size: 15px; color: #f2f2f2; }
 .pf-cta-s { margin-top: 6px !important; font-size: 13.5px; color: #bdbdbd; }
 .pf-cta-b { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; min-height: 44px; padding: 0 26px; border-radius: 30px; background: #f0be28; color: #0d0d0d; font-size: 14px; font-weight: 700; text-decoration: none; }
+.pf-rv { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pf-rc { font-family: system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,sans-serif; text-align: right; margin: 0; background: #171717; border: 1px solid #2a2a2a; border-radius: 16px; padding: 18px; min-width: 0; }
+.pf-av { display: block; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 1px solid #f0be28; background: #0d0d0d; }
+.pf-rc figcaption { margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }
+.pf-rc figcaption b { font-size: 15px; font-weight: 600; color: #f2f2f2; }
+.pf-rc figcaption span { font-size: 13px; color: #8a8a8a; letter-spacing: 0; text-transform: none; }
+.pf-rc blockquote { margin: 12px 0 0; font-size: 15px; line-height: 1.9; color: #dcdcdc; overflow-wrap: anywhere; }
+@media (min-width: 720px) { .pf-rv { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .pf-rv { grid-template-columns: repeat(3, 1fr); } }
+.pf-av-i { display: flex; align-items: center; justify-content: center; color: #f0be28; font-size: 18px; font-weight: 600; letter-spacing: 0; line-height: 1; }
+.pf-av-i svg { display: block; }
+.pf-rc blockquote { white-space: pre-line; }
