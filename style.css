@@ -117,3 +117,14 @@ html { scroll-behavior: smooth; }
 .pf-cl2 { display: flex; gap: 10px; margin-top: 4px; }
 .pf-cl2 a { border: 1px solid #f0be28; border-radius: 30px; padding: 0 16px; min-height: 40px; display: inline-flex; align-items: center; font-size: 14px; }
 @media (min-width: 720px) { .pf-cts { grid-template-columns: repeat(3, 1fr); } }
+
+.pf-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; box-shadow: 0 0 0 1px rgba(255,255,255,.28); }
+.pf-chip[aria-pressed="true"] .pf-dot { box-shadow: 0 0 0 1.5px #0d0d0d; }
+.pf-d-blue { background: #1a70b0; }
+.pf-d-yellow { background: #f0b010; }
+.pf-d-purple { background: #7a2a86; }
+.pf-d-teal { background: #35848e; }
+.pf-d-dark { background: #0d0d0d; box-shadow: 0 0 0 1px #7a7a7a; }
+.pf-d-light { background: #f2f2f2; }
+.pf-d-multi { background: linear-gradient(135deg, #1a70b0 0 50%, #f0b010 50% 100%); }
+.pf-chip[aria-pressed="true"] .pf-d-dark { box-shadow: 0 0 0 1.5px #0d0d0d; background: #0d0d0d; }
