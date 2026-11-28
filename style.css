@@ -89,3 +89,4 @@ html { scroll-behavior: smooth; }
 .pf-acc-v { flex: 1; font-weight: 600; color: #f0be28; }
 .pf-acc-c { font-size: 22px; line-height: 1; color: #f0be28; width: 24px; text-align: center; }
 .pf-chips[hidden] { display: none; }
+.pf-sec-bar { padding: 18px 0 14px; }
