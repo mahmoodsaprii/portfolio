@@ -149,3 +149,13 @@ html { scroll-behavior: smooth; }
 .pf-gn-c .pf-tag { margin-bottom: 10px; }
 .pf-gn-c p { margin: 0; color: #bdbdbd; font-size: 13.5px; line-height: 1.6; }
 .pf-gn-d { flex: none; width: 1px; background: #3a3a3a; }
+.pf-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+.pf-steps li { display: flex; gap: 14px; align-items: baseline; }
+.pf-sn { flex: none; width: 24px; font-size: 12px; letter-spacing: 2px; color: #f0be28; }
+.pf-steps b { display: block; font-size: 15px; font-weight: 600; color: #f2f2f2; }
+.pf-steps p { margin: 2px 0 0; font-size: 13.5px; line-height: 1.6; color: #bdbdbd; }
+.pf-cta { text-align: center; padding-bottom: 8px; }
+.pf-cta p { margin: 0; }
+.pf-cta-t { font-size: 15px; color: #f2f2f2; }
+.pf-cta-s { margin-top: 6px !important; font-size: 13.5px; color: #bdbdbd; }
+.pf-cta-b { display: inline-flex; align-items: center; justify-content: center; margin-top: 18px; min-height: 44px; padding: 0 26px; border-radius: 30px; background: #f0be28; color: #0d0d0d; font-size: 14px; font-weight: 700; text-decoration: none; }
