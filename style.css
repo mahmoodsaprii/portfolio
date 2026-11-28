@@ -128,3 +128,13 @@ html { scroll-behavior: smooth; }
 .pf-d-light { background: #f2f2f2; }
 .pf-d-multi { background: linear-gradient(135deg, #1a70b0 0 50%, #f0b010 50% 100%); }
 .pf-chip[aria-pressed="true"] .pf-d-dark { box-shadow: 0 0 0 1.5px #0d0d0d; background: #0d0d0d; }
+.pf-dot { --hl: radial-gradient(circle at 34% 28%, rgba(255,255,255,.85) 0, rgba(255,255,255,.35) 18%, rgba(255,255,255,0) 38%); box-shadow: 0 0 0 .5px rgba(255,255,255,.22), inset -.8px -.8px 1.4px rgba(0,0,0,.35); }
+.pf-chip[aria-pressed="true"] .pf-dot { box-shadow: 0 0 0 1.5px #0d0d0d, inset -.8px -.8px 1.4px rgba(0,0,0,.35); }
+.pf-d-blue { background: var(--hl), radial-gradient(circle at 35% 30%, #63aee9 0, #1a70b0 55%, #0e4676 100%); }
+.pf-d-yellow { background: var(--hl), radial-gradient(circle at 35% 30%, #ffe27a 0, #f0b010 55%, #c28400 100%); }
+.pf-d-purple { background: var(--hl), radial-gradient(circle at 35% 30%, #b46ec8 0, #7a2a86 55%, #4a1455 100%); }
+.pf-d-teal { background: var(--hl), radial-gradient(circle at 35% 30%, #72c6ce 0, #35848e 55%, #1d5660 100%); }
+.pf-d-dark { background: var(--hl), radial-gradient(circle at 35% 30%, #5c5c5c 0, #1a1a1a 55%, #000 100%); box-shadow: 0 0 0 1px #7a7a7a, inset -.8px -.8px 1.4px rgba(0,0,0,.5); }
+.pf-chip[aria-pressed="true"] .pf-d-dark { box-shadow: 0 0 0 1.5px #0d0d0d, inset -.8px -.8px 1.4px rgba(0,0,0,.5); }
+.pf-d-light { background: var(--hl), radial-gradient(circle at 35% 30%, #ffffff 0, #ececec 55%, #b2b2b2 100%); }
+.pf-d-multi { background: var(--hl), linear-gradient(135deg, #2f86c6 0 50%, #ffc830 50% 100%); }
