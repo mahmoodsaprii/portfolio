@@ -71,3 +71,9 @@ html { background:#0d0d0d; font-family: system-ui,-apple-system,"Segoe UI",Robot
 .pf-chips-static .pf-chip-s[aria-pressed="true"] { background: #f0be28; color: #0d0d0d; font-weight: 700; }
 .pf-chips-static .pf-chip-s[aria-pressed="true"] i { color: #0d0d0d; }
 .pf-dim { opacity: .4; }
+.pf-portrait { position: relative; }
+.pf-portrait::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(240,190,40,.45), inset 0 0 14px 2px rgba(13,13,13,.35); pointer-events: none; }
+.pf-stats a.pf-stat { border-top: 1px solid #2a2a2a; padding-top: 12px; display: flex; flex-direction: column; text-decoration: none; min-height: 44px; }
+.pf-stats a.pf-stat:hover b, .pf-stats a.pf-stat:focus-visible b { color: #fff; }
+.pf-portrait::after { box-shadow: inset 0 0 0 2px rgba(240,190,40,.45); background: radial-gradient(circle, rgba(13,13,13,0) 58%, rgba(13,13,13,.5) 100%); }
+html { scroll-behavior: smooth; }
