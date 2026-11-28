@@ -25,7 +25,7 @@ function render(){
  const specCount=k=>k==='plastic'?0:all.filter(p=>SP[p.src]===k).length;
  const styleCount=c=>all.filter(p=>p.c.id===c.id).length;
  const specLabel=(SPECS.find(x=>x[0]===spec)||[])[1];
- const specBtn=(k,l,inWork)=>{const n=specCount(k),on=spec===k;return $('button',{type:'button',class:(inWork?'pf-chip':'pf-chip pf-chip-s')+'','aria-pressed':String(on),onclick:()=>{if(k==='plastic'){goTo('ads');return}spec=on?'all':k;style='all';if(!inWork)goWork();render()}},k==='plastic'?(inWork?'Social campaigns':l):[l+' ',$('i',{},String(n))])};
+ const specBtn=(k,l,inWork)=>{const n=specCount(k),on=spec===k;return $('button',{type:'button',class:(inWork?'pf-chip':'pf-chip pf-chip-s')+'','aria-pressed':String(on),onclick:()=>{if(k==='plastic'){goTo('ads');return}spec=on?'all':k;style='all';if(!inWork)goWork();render()}},k==='plastic'?'Social campaigns':[l+' ',$('i',{},String(n))])};
  const title=[specLabel,active&&active.name].filter(Boolean).join(' · ')||'All designs';
  const root=$('div',{class:'pf-root'},
  $('section',{class:'pf-cover'},$('div',{class:'pf-cover-text'},$('div',{class:'pf-tag'},'Medical social media · Egypt'),$('h1',{},'Mahmood Saprii'),$('h2',{class:'pf-gold'},'Graphic Designer & Media Buyer for Doctors & Clinics'),$('p',{class:'pf-sub'},"Designs and Meta campaigns for doctors' pages. OB/GYN, ENT, urology, nutrition, physiotherapy, pharmacy and plastic surgery."),$('div',{class:'pf-meta'},'Freelance since 2023')),$('div',{class:'pf-portrait'},$('img',{src:D.portrait,alt:'Mahmood Saprii'}))),
