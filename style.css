@@ -144,3 +144,8 @@ html { scroll-behavior: smooth; }
 .pf-ct:not(.pf-ct-p) { position: relative; cursor: pointer; }
 .pf-ct:not(.pf-ct-p) .pf-cb > a::after { content: ""; position: absolute; inset: 0; border-radius: 16px; }
 .pf-ct:not(.pf-ct-p) .pf-cb > a:focus-visible::after { outline: 2px solid #f0be28; outline-offset: -2px; }
+.pf-gn { display: flex; gap: 16px; align-items: stretch; }
+.pf-gn-c { flex: 1 1 0; min-width: 0; }
+.pf-gn-c .pf-tag { margin-bottom: 10px; }
+.pf-gn-c p { margin: 0; color: #bdbdbd; font-size: 13.5px; line-height: 1.6; }
+.pf-gn-d { flex: none; width: 1px; background: #3a3a3a; }
