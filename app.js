@@ -36,7 +36,7 @@ function render(){
   $('div',{class:'pf-chips',id:'sp',hidden:openSp?null:'',role:'group','aria-label':'Filter by specialty'},$('button',{type:'button',class:'pf-chip','aria-pressed':String(spec==='all'&&style==='all'),onclick:resetAll},'All ',$('i',{},String(all.length))),SPECS.map(x=>specBtn(x[0],x[1],true))),
   acc('Style',active?active.name:'All',openSt,()=>{openSt=!openSt;render()},'st','styles'),
   $('div',{class:'pf-chips',id:'st',hidden:openSt?null:'',role:'group','aria-label':'Filter by style'},$('button',{type:'button',class:'pf-chip','aria-pressed':String(spec==='all'&&style==='all'),onclick:resetAll},'All ',$('i',{},String(all.length))),D.clients.map(c=>{const n=styleCount(c),on=style===c.id;return $('button',{type:'button',class:'pf-chip'+(n===0&&!on?' pf-dim':''),'aria-pressed':String(on),onclick:()=>{style=on?'all':c.id;spec='all';render()}},c.name+' ',$('i',{},String(n)))})),
-  acc('Campaigns','6 campaigns',openCa,()=>{openCa=!openCa;render()},'ca','ads'),
+  acc('Campaigns','All',openCa,()=>{openCa=!openCa;render()},'ca','ads'),
   $('div',{id:'ca',hidden:openCa?null:''},
  $('section',{class:'pf-sec'},$('div',{class:'pf-tag'},'Paid media · Meta Ads'),$('h2',{},'Dr. Mohamed Awad, plastic surgery'),$('p',{class:'pf-sub'},'Three separate engagement campaigns, results as reported by Meta Ads Manager.'),camps(D.awad),$('p',{class:'pf-note'},'Figures are per campaign and not combined.')),
  $('section',{class:'pf-sec'},$('div',{class:'pf-tag'},'Paid media · Meta Ads'),$('h2',{},'Other campaigns'),$('p',{class:'pf-sub'},'Different objectives, each with the result Meta reports for it.'),camps(D.other),$('p',{class:'pf-note'},'Results as shown in Meta Ads Manager.'))),
