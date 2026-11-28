@@ -22,10 +22,10 @@ function render(){
  const okS=p=>spec==='all'||SP[p.src]===spec, okT=p=>style==='all'||p.c.id===style;
  const shown=all.filter(p=>okS(p)&&okT(p));
  const active=D.clients.find(c=>c.id===style);
- const specCount=k=>k==='plastic'?0:all.filter(p=>SP[p.src]===k&&okT(p)).length;
- const styleCount=c=>all.filter(p=>p.c.id===c.id&&okS(p)).length;
+ const specCount=k=>k==='plastic'?0:all.filter(p=>SP[p.src]===k).length;
+ const styleCount=c=>all.filter(p=>p.c.id===c.id).length;
  const specLabel=(SPECS.find(x=>x[0]===spec)||[])[1];
- const specBtn=(k,l,inWork)=>{const n=specCount(k),on=spec===k;return $('button',{type:'button',class:inWork?'pf-chip':'pf-chip pf-chip-s','aria-pressed':String(on),onclick:()=>{spec=on?'all':k;if(!inWork)goWork();render();if(spec==='plastic'&&inWork){const t=document.getElementById('ads');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}}},l+' ',$('i',{},k==='plastic'?'ads':String(n)))};
+ const specBtn=(k,l,inWork)=>{const n=specCount(k),on=spec===k;return $('button',{type:'button',class:inWork?'pf-chip':'pf-chip pf-chip-s','aria-pressed':String(on),onclick:()=>{spec=on?'all':k;style='all';if(!inWork)goWork();render();if(spec==='plastic'&&inWork){const t=document.getElementById('ads');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}}},l+' ',$('i',{},k==='plastic'?'ads':String(n)))};
  const title=[specLabel,active&&active.name].filter(Boolean).join(' · ')||'All designs';
  const root=$('div',{class:'pf-root'},
  $('section',{class:'pf-cover'},$('div',{class:'pf-cover-text'},$('div',{class:'pf-tag'},'Medical social media · Egypt'),$('h1',{},'Mahmood Saprii'),$('h2',{class:'pf-gold'},'Graphic Designer & Media Buyer for Doctors & Clinics'),$('p',{class:'pf-sub'},"Designs and Meta campaigns for doctors' pages. OB/GYN, ENT, urology, nutrition, physiotherapy, pharmacy and plastic surgery."),$('div',{class:'pf-meta'},'Freelance since 2023')),$('div',{class:'pf-portrait'},$('img',{src:D.portrait,alt:'Mahmood Saprii'}))),
@@ -36,7 +36,7 @@ function render(){
   $('div',{class:'pf-lbl'},'Specialty'),
   $('div',{class:'pf-chips',role:'group','aria-label':'Filter by specialty'},$('button',{type:'button',class:'pf-chip','aria-pressed':String(spec==='all'&&style==='all'),onclick:resetAll},'All ',$('i',{},String(all.length))),SPECS.map(x=>specBtn(x[0],x[1],true))),
   $('div',{class:'pf-lbl',id:'styles'},'Style'),
-  $('div',{class:'pf-chips',role:'group','aria-label':'Filter by style'},$('button',{type:'button',class:'pf-chip','aria-pressed':String(spec==='all'&&style==='all'),onclick:resetAll},'All ',$('i',{},String(all.length))),D.clients.map(c=>{const n=styleCount(c),on=style===c.id;return $('button',{type:'button',class:'pf-chip'+(n===0&&!on?' pf-dim':''),'aria-pressed':String(on),onclick:()=>{style=on?'all':c.id;render()}},c.name+' ',$('i',{},String(n)))})),
+  $('div',{class:'pf-chips',role:'group','aria-label':'Filter by style'},$('button',{type:'button',class:'pf-chip','aria-pressed':String(spec==='all'&&style==='all'),onclick:resetAll},'All ',$('i',{},String(all.length))),D.clients.map(c=>{const n=styleCount(c),on=style===c.id;return $('button',{type:'button',class:'pf-chip'+(n===0&&!on?' pf-dim':''),'aria-pressed':String(on),onclick:()=>{style=on?'all':c.id;spec='all';render()}},c.name+' ',$('i',{},String(n)))})),
   active?$('div',{class:'pf-about'},$('b',{},active.name),$('p',{},active.desc)):'',
   spec==='plastic'?$('div',{class:'pf-about'},$('b',{},'Plastic surgery'),$('p',{},'This specialty is shown through Meta Ads campaigns. See the campaign results below.')):'',
   (shown.length===0&&spec!=='plastic')?$('div',{class:'pf-about'},$('b',{},'No designs for this combination'),$('p',{},'Try another style, or tap All.')):'',
