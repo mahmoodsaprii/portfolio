@@ -101,3 +101,4 @@ html { scroll-behavior: smooth; }
 .pf-stats a.pf-stat { align-items: center; text-align: center; border-top: 0; padding-top: 4px; }
 .pf-stats a.pf-stat b { width: 72px; height: 72px; border: 2px solid #f0be28; border-radius: 50%; display: flex; align-items: center; justify-content: center; line-height: 1; box-sizing: border-box; }
 .pf-stats a.pf-stat span { margin-top: 10px; }
+.pf-camp-t .pf-eg { color: #f0be28; }
