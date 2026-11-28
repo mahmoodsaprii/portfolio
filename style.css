@@ -187,3 +187,7 @@ html { scroll-behavior: smooth; }
 .pf-rvbtn[aria-pressed="true"] { background: #f0be28; color: #0d0d0d; border-color: #f0be28; }
 .pf-rvbar { display: flex; align-items: center; gap: 12px; }
 .pf-rvst { color: #f0be28; font-size: 24px; letter-spacing: 2px; line-height: 1; white-space: nowrap; }
+.pf-rvbtn { display: inline-flex; align-items: center; gap: 10px; }
+.pf-rvar { width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 8px solid currentColor; }
+.pf-rvbtn[aria-pressed="true"] .pf-rvar { border-top: 0; border-bottom: 8px solid currentColor; }
+.pf-rvst { font-size: 26px; }
