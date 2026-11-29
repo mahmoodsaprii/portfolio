@@ -2,7 +2,7 @@ const D={"clients": [{"id": "blue", "name": "Blue", "desc": "Blue backgrounds wi
 const $=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==='class')e.className=v;else if(x.startsWith('on'))e.addEventListener(x.slice(2),v);else if(v!==null)e.setAttribute(x,v)}for(const c of k.flat())e.append(c);return e};
 const all=D.clients.flatMap(c=>c.photos.map((src,i)=>({src,c,n:i+1})));
 let spec='all',style='all',openSp=false,openSt=false,openCa=false,browse=false,openCe=false,cel=false,rvOn=false;
-const CEL=new Set(['photos/eid-01.jpg','photos/eid-02.jpg','photos/obgyn-03.jpg','photos/obgyn-07.jpg','photos/obgyn-09.jpg','photos/obgyn-10.jpg']);
+const CEL=new Set(['photos/eid-01.jpg','photos/eid-02.jpg','photos/obgyn-03.jpg','photos/obgyn-07.jpg','photos/obgyn-09.jpg','photos/obgyn-10.jpg','photos/yellow-29.jpg','photos/yellow-30.jpg','photos/yellow-31.jpg','photos/yellow-32.jpg']);
 const resetAll=()=>{const on=browse&&spec==='all'&&style==='all'&&!cel;spec='all';style='all';cel=false;browse=!on;render()};
 const goTo=id=>{const w=document.getElementById(id);if(w)w.scrollIntoView({behavior:'smooth',block:'start'})};
 const goWork=()=>{const w=document.getElementById('work');if(w)w.scrollIntoView({behavior:'smooth',block:'start'})};
