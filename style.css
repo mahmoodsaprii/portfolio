@@ -194,3 +194,5 @@ html { scroll-behavior: smooth; }
 .pf-wa { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; border-radius: 50%; background: #f0be28; color: #0d0d0d; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 16px rgba(0,0,0,.5); z-index: 40; text-decoration: none; }
 .pf-wa:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .pf-foot { padding-bottom: 84px; }
+.pf-cta-b, .pf-wa, .pf-chip[aria-pressed="true"], .pf-chips-static .pf-chip-s[aria-pressed="true"], .pf-rvbtn[aria-pressed="true"] { background: linear-gradient(135deg, #ffe27a 0%, #f0be28 45%, #d89a0a 100%); box-shadow: 0 0 12px rgba(240,190,40,.55), 0 0 26px rgba(240,190,40,.28); }
+.pf-wa { box-shadow: 0 0 14px rgba(240,190,40,.6), 0 0 30px rgba(240,190,40,.3), 0 4px 14px rgba(0,0,0,.5); }
